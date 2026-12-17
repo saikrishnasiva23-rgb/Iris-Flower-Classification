@@ -1,0 +1,230 @@
+{
+  "project": "Iris Flower Classification",
+  "trained_at": "2026-12-11T11:27:54+00:00",
+  "selected_model": "Support Vector Machine",
+  "selection_rule": "Highest test accuracy; ties broken by macro F1-score, then by cross-validation accuracy on the training set.",
+  "dataset": {
+    "file": "data\\Iris.csv",
+    "rows": 150,
+    "columns": 6,
+    "column_names": [
+      "Id",
+      "SepalLengthCm",
+      "SepalWidthCm",
+      "PetalLengthCm",
+      "PetalWidthCm",
+      "Species"
+    ],
+    "rows_used": 150,
+    "feature_columns": [
+      "SepalLengthCm",
+      "SepalWidthCm",
+      "PetalLengthCm",
+      "PetalWidthCm"
+    ],
+    "target_column": "Species",
+    "classes": [
+      "Iris-setosa",
+      "Iris-versicolor",
+      "Iris-virginica"
+    ],
+    "cleaning_report": {
+      "rows_before": 150,
+      "columns_before": 6,
+      "non_numeric_values": {
+        "SepalLengthCm": 0,
+        "SepalWidthCm": 0,
+        "PetalLengthCm": 0,
+        "PetalWidthCm": 0
+      },
+      "out_of_range_values": {
+        "SepalLengthCm": 0,
+        "SepalWidthCm": 0,
+        "PetalLengthCm": 0,
+        "PetalWidthCm": 0
+      },
+      "invalid_labels": 0,
+      "missing_values": {
+        "SepalLengthCm": 0,
+        "SepalWidthCm": 0,
+        "PetalLengthCm": 0,
+        "PetalWidthCm": 0,
+        "Species": 0
+      },
+      "rows_dropped_missing_target": 0,
+      "rows_with_missing_features": 0,
+      "duplicate_rows": 3,
+      "duplicate_ids": [
+        10,
+        35,
+        38,
+        102,
+        143
+      ],
+      "duplicates_dropped": false,
+      "rows_after": 150,
+      "class_counts": {
+        "Iris-setosa": 50,
+        "Iris-versicolor": 50,
+        "Iris-virginica": 50
+      }
+    }
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "train_samples": 120,
+    "test_samples": 30,
+    "cv_folds": 5
+  },
+  "feature_ranges": {
+    "SepalLengthCm": {
+      "min": 4.3,
+      "max": 7.9
+    },
+    "SepalWidthCm": {
+      "min": 2.0,
+      "max": 4.4
+    },
+    "PetalLengthCm": {
+      "min": 1.1,
+      "max": 6.9
+    },
+    "PetalWidthCm": {
+      "min": 0.1,
+      "max": 2.5
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.9666666666666667,
+    "precision_macro": 0.9696969696969697,
+    "recall_macro": 0.9666666666666667,
+    "f1_macro": 0.9665831244778612,
+    "classification_report": {
+      "Iris-setosa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Iris-versicolor": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Iris-virginica": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9696969696969697,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9665831244778612,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9696969696969696,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9665831244778613,
+        "support": 30.0
+      }
+    },
+    "classification_report_text": "                 precision    recall  f1-score   support\n\n    Iris-setosa      1.000     1.000     1.000        10\nIris-versicolor      1.000     0.900     0.947        10\n Iris-virginica      0.909     1.000     0.952        10\n\n       accuracy                          0.967        30\n      macro avg      0.970     0.967     0.967        30\n   weighted avg      0.970     0.967     0.967        30\n",
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        10
+      ]
+    ],
+    "labels": [
+      "Iris-setosa",
+      "Iris-versicolor",
+      "Iris-virginica"
+    ],
+    "test_samples": 30,
+    "misclassified": 1
+  },
+  "cv_accuracy_mean": 0.9666666666666668,
+  "cv_accuracy_std": 0.016666666666666653,
+  "model_comparison": [
+    {
+      "model": "Support Vector Machine",
+      "cv_accuracy_mean": 0.9666666666666668,
+      "cv_accuracy_std": 0.016666666666666653,
+      "train_accuracy": 0.975,
+      "test_accuracy": 0.9666666666666667,
+      "precision_macro": 0.9696969696969697,
+      "recall_macro": 0.9666666666666667,
+      "f1_macro": 0.9665831244778612,
+      "misclassified": 1
+    },
+    {
+      "model": "Decision Tree",
+      "cv_accuracy_mean": 0.9583333333333334,
+      "cv_accuracy_std": 0.026352313834736508,
+      "train_accuracy": 0.9833333333333333,
+      "test_accuracy": 0.9666666666666667,
+      "precision_macro": 0.9696969696969697,
+      "recall_macro": 0.9666666666666667,
+      "f1_macro": 0.9665831244778612,
+      "misclassified": 1
+    },
+    {
+      "model": "Random Forest",
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.0311804782231162,
+      "train_accuracy": 0.9833333333333333,
+      "test_accuracy": 0.9666666666666667,
+      "precision_macro": 0.9696969696969697,
+      "recall_macro": 0.9666666666666667,
+      "f1_macro": 0.9665831244778612,
+      "misclassified": 1
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy_mean": 0.9583333333333334,
+      "cv_accuracy_std": 0.026352313834736508,
+      "train_accuracy": 0.9583333333333334,
+      "test_accuracy": 0.9333333333333333,
+      "precision_macro": 0.9333333333333332,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9333333333333332,
+      "misclassified": 2
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "cv_accuracy_mean": 0.9583333333333334,
+      "cv_accuracy_std": 0.026352313834736508,
+      "train_accuracy": 0.975,
+      "test_accuracy": 0.9333333333333333,
+      "precision_macro": 0.9444444444444445,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9326599326599326,
+      "misclassified": 2
+    }
+  ],
+  "library_versions": {
+    "python": "3.13.5",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.5",
+    "numpy": "2.3.5",
+    "joblib": "1.5.2",
+    "matplotlib": "3.10.8"
+  }
+}

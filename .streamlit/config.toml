@@ -1,0 +1,20 @@
+# Streamlit settings for this project (read automatically by `streamlit run app.py`).
+
+# Light and dark mode are chosen in the app's own Settings panel (gear button,
+# top right), which applies the colours in static/css/style.css. Streamlit's
+# built-in theme is fixed to this light base so both modes always look the same.
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+backgroundColor = "#f5f7fb"
+secondaryBackgroundColor = "#f4f6fb"
+textColor = "#101828"
+
+[client]
+# Hide Streamlit's own menu (with its separate theme settings) and developer
+# items such as "Deploy": the app's Settings button is the only settings menu.
+toolbarMode = "minimal"
+
+[browser]
+# Do not send anonymous usage statistics to Streamlit.
+gatherUsageStats = false

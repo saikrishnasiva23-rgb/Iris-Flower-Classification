@@ -1,0 +1,22 @@
+# Iris Flower Classifier - Python dependencies
+# Tested with Python 3.13.5 on Windows 11.
+# Install with:  py -m pip install -r requirements.txt
+
+# Data processing
+pandas==3.0.5
+numpy==2.3.5
+
+# Machine learning and model persistence
+# (scikit-learn must match the version the saved SVM model was trained with)
+scikit-learn==1.9.0
+joblib==1.5.2
+
+# Web application
+streamlit==1.63.0
+
+# Charts made by train_model.py (not needed to run the app)
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Testing
+pytest==9.1.1
